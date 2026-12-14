@@ -1,0 +1,45 @@
+Search terms report
+"November 1, 2026 - November 30, 2026"
+Search term,Match type,Added/Excluded,Campaign,Ad group,Clicks,Impr.,CTR,Currency code,Avg. CPC,Cost,Conv. rate,Conversions,Cost / conv.,Conv. value
+emergency plumber near me,Phrase match,None,Plumbing - Repairs,Emergency,420,"3,100",13.55%,USD,6.50,"2,730.00",10.95%,46.00,59.35,"13,800.00"
+plumber near me,Phrase match,Added,Plumbing - Repairs,General,610,"5,200",11.73%,USD,6.00,"3,660.00",8.52%,52.00,70.38,"15,600.00"
+24 hour plumber,Phrase match,None,Plumbing - Repairs,Emergency,230,"1,900",12.11%,USD,7.00,"1,610.00",10.43%,24.00,67.08,"7,200.00"
+emergency plumber,Phrase match,Added,Plumbing - Repairs,Emergency,300,"2,600",11.54%,USD,7.00,"2,100.00",10.33%,31.00,67.74,"9,300.00"
+leak repair plumber,Phrase match,None,Plumbing - Repairs,Leaks,150,"1,300",11.54%,USD,6.50,975.00,9.33%,14.00,69.64,"4,200.00"
+leaky faucet repair,Phrase match,None,Plumbing - Repairs,Leaks,120,"1,500",8.00%,USD,5.00,600.00,7.50%,9.00,66.67,"2,700.00"
+how to fix a leaky faucet,Phrase match,None,Plumbing - Repairs,Leaks,160,"4,200",3.81%,USD,3.00,480.00,0.00%,0.00,0.00,0.00
+how to fix a running toilet,Phrase match,None,Plumbing - Repairs,General,110,"3,000",3.67%,USD,3.00,330.00,0.00%,0.00,0.00,0.00
+how to unclog a drain,Phrase match,None,Plumbing - Repairs,Drains,140,"3,800",3.68%,USD,3.00,420.00,0.71%,1.00,420.00,300.00
+drain cleaning service,Phrase match,None,Plumbing - Repairs,Drains,190,"1,600",11.88%,USD,6.50,"1,235.00",10.00%,19.00,65.00,"5,700.00"
+drain cleaning near me,Phrase match,None,Plumbing - Repairs,Drains,170,"1,400",12.14%,USD,6.50,"1,105.00",10.59%,18.00,61.39,"5,400.00"
+drain cleaner chemical,Phrase match,None,Plumbing - Repairs,Drains,60,"1,100",5.45%,USD,3.00,180.00,0.00%,0.00,0.00,0.00
+plumber jobs,Phrase match,None,Plumbing - Repairs,General,85,900,9.44%,USD,4.00,340.00,0.00%,0.00,0.00,0.00
+plumbing jobs near me,Phrase match,None,Plumbing - Repairs,General,70,760,9.21%,USD,4.00,280.00,0.00%,0.00,0.00,0.00
+plumber apprentice jobs,Phrase match,None,Plumbing - Repairs,General,40,420,9.52%,USD,4.00,160.00,0.00%,0.00,0.00,0.00
+plumber salary,Phrase match,None,Plumbing - Repairs,General,65,800,8.12%,USD,4.00,260.00,0.00%,0.00,0.00,0.00
+how to become a plumber,Phrase match,None,Plumbing - Repairs,General,55,700,7.86%,USD,4.00,220.00,0.00%,0.00,0.00,0.00
+plumbing supplies,Phrase match,None,Plumbing - Repairs,General,90,"1,200",7.50%,USD,5.00,450.00,2.22%,2.00,225.00,600.00
+plumbing supply store near me,Phrase match,None,Plumbing - Repairs,General,50,650,7.69%,USD,5.00,250.00,2.00%,1.00,250.00,300.00
+free plumbing estimate,Phrase match,None,Plumbing - Repairs,General,45,500,9.00%,USD,7.00,315.00,4.44%,2.00,157.50,600.00
+plumber cost per hour,Phrase match,None,Plumbing - Repairs,General,95,"1,300",7.31%,USD,6.00,570.00,6.32%,6.00,95.00,"1,800.00"
+cheap plumber,Phrase match,None,Plumbing - Repairs,General,80,900,8.89%,USD,6.00,480.00,6.25%,5.00,96.00,"1,500.00"
+diy drain cleaning,Phrase match,None,Plumbing - Repairs,Drains,45,"1,200",3.75%,USD,3.00,135.00,0.00%,0.00,0.00,0.00
+diy toilet repair,Phrase match,None,Plumbing - Repairs,General,40,"1,000",4.00%,USD,3.00,120.00,0.00%,0.00,0.00,0.00
+plumber reviews,Phrase match,None,Plumbing - Repairs,General,50,600,8.33%,USD,6.00,300.00,8.00%,4.00,75.00,"1,200.00"
+plumbing youtube,Phrase match,None,Plumbing - Repairs,General,25,700,3.57%,USD,2.00,50.00,0.00%,0.00,0.00,0.00
+plumber memes,Phrase match,Excluded,Plumbing - Repairs,General,12,300,4.00%,USD,1.50,18.00,0.00%,0.00,0.00,0.00
+water heater installation,Phrase match,Added,Water Heaters,Installation,210,"1,800",11.67%,USD,11.00,"2,310.00",10.00%,21.00,110.00,"6,300.00"
+tankless water heater installation,Phrase match,None,Water Heaters,Installation,130,"1,100",11.82%,USD,12.00,"1,560.00",9.23%,12.00,130.00,"3,600.00"
+water heater repair,Phrase match,Added,Water Heaters,Repair,180,"1,700",10.59%,USD,10.00,"1,800.00",10.56%,19.00,94.74,"5,700.00"
+water heater repair near me,Phrase match,None,Water Heaters,Repair,120,"1,000",12.00%,USD,10.00,"1,200.00",10.83%,13.00,92.31,"3,900.00"
+water heater not working,Phrase match,None,Water Heaters,Repair,90,"1,500",6.00%,USD,7.00,630.00,3.33%,3.00,210.00,900.00
+how to drain a water heater,Phrase match,None,Water Heaters,Repair,75,"2,100",3.57%,USD,4.00,300.00,0.00%,0.00,0.00,0.00
+water heater replacement cost,Phrase match,None,Water Heaters,Installation,110,"1,300",8.46%,USD,9.00,990.00,7.27%,8.00,123.75,"2,400.00"
+water heater for sale,Phrase match,None,Water Heaters,Installation,60,900,6.67%,USD,6.00,360.00,0.00%,0.00,0.00,0.00
+water heater manual pdf,Phrase match,None,Water Heaters,Repair,35,800,4.38%,USD,3.00,105.00,0.00%,0.00,0.00,0.00
+water heater installation jobs,Phrase match,None,Water Heaters,Installation,20,200,10.00%,USD,6.00,120.00,0.00%,0.00,0.00,0.00
+acme plumbing,Phrase match,Added,Brand,Brand,260,600,43.33%,USD,1.50,390.00,26.92%,70.00,5.57,"21,000.00"
+acme plumbing reviews,Phrase match,None,Brand,Brand,40,120,33.33%,USD,1.50,60.00,15.00%,6.00,10.00,"1,800.00"
+acme plumbing jobs,Phrase match,None,Brand,Brand,30,90,33.33%,USD,1.50,45.00,0.00%,0.00,0.00,0.00
+acme plumbing phone number,Phrase match,None,Brand,Brand,80,200,40.00%,USD,1.50,120.00,22.50%,18.00,6.67,"5,400.00"
+Total: Search terms, --, --, --, --,"4,947","56,040",8.83%,USD,5.94,"29,363.00",8.17%,404.00,72.68,"121,200.00"

@@ -1,0 +1,19 @@
+﻿phrase,status,terms,impressions,clicks,cost,conversions,cvr,baseline_cvr,expected_conversions,p_value,q_value,click_share,covered_by,reasons
+二手,negative,2,2500,145,2900,0,0.0000,0.0662,9.61,4.83e-05,0.000318,0.0364,,0 conv. where 9.6 were expected (CVR 0.00% vs 6.62% baseline)
+教學,negative,2,4500,205,2425,0,0.0000,0.0662,13.58,7.9e-07,1.3e-05,0.0514,,0 conv. where 13.6 were expected (CVR 0.00% vs 6.62% baseline)
+冷氣清潔劑,negative,2,3500,180,2160,0,0.0000,0.0662,11.92,4.38e-06,4.82e-05,0.0452,,0 conv. where 11.9 were expected (CVR 0.00% vs 6.62% baseline)
+徵才,negative,4,1760,175,2150,0,0.0000,0.0662,11.59,6.17e-06,5.09e-05,0.0439,,0 conv. where 11.6 were expected (CVR 0.00% vs 6.62% baseline)
+處理,negative,1,2000,90,1800,0,0.0000,0.0662,5.96,0.00209,0.00768,0.0226,,0 conv. where 6.0 were expected (CVR 0.00% vs 6.62% baseline)
+遙控器,negative,2,3900,120,1200,0,0.0000,0.0662,7.95,0.000268,0.00126,0.0301,,0 conv. where 7.9 were expected (CVR 0.00% vs 6.62% baseline)
+步驟,negative,1,1500,70,700,0,0.0000,0.0662,4.64,0.00825,0.0227,0.0176,,0 conv. where 4.6 were expected (CVR 0.00% vs 6.62% baseline)
+冷氣學徒,negative,1,700,55,660,0,0.0000,0.0662,3.64,0.0231,0.0475,0.0138,,0 conv. where 3.6 were expected (CVR 0.00% vs 6.62% baseline)
+冷氣不冷,review,2,4600,230,5300,6,0.0261,0.0662,15.24,0.00534,0.016,0.0577,,"6 conv. where 15.2 were expected (CVR 2.61% vs 6.62% baseline); still converts: try bids, ad copy or the landing page before excluding"
+漏水,review,2,3400,195,4125,7,0.0359,0.0662,12.92,0.0506,0.0928,0.0489,,"7 conv. where 12.9 were expected (CVR 3.59% vs 6.62% baseline); still converts: try bids, ad copy or the landing page before excluding"
+自己,review,3,6600,310,4000,1,0.0032,0.0662,20.54,1.36e-08,4.49e-07,0.0778,,"1 conv. where 20.5 were expected (CVR 0.32% vs 6.62% baseline); still converts: try bids, ad copy or the landing page before excluding"
+自己清洗,review,1,3100,150,1500,1,0.0067,0.0662,9.94,0.000399,0.00164,0.0376,,"1 conv. where 9.9 were expected (CVR 0.67% vs 6.62% baseline); still converts: try bids, ad copy or the landing page before excluding"
+師傅,covered,2,1400,125,1500,0,0.0000,0.0662,8.28,0.00019,0.00105,0.0314,徵才,0 conv. where 8.3 were expected (CVR 0.00% vs 6.62% baseline)
+二手冷氣,covered,1,1000,60,1200,0,0.0000,0.0662,3.97,0.0164,0.0386,0.0151,二手,0 conv. where 4.0 were expected (CVR 0.00% vs 6.62% baseline)
+買賣,covered,1,1000,60,1200,0,0.0000,0.0662,3.97,0.0164,0.0386,0.0151,二手,0 conv. where 4.0 were expected (CVR 0.00% vs 6.62% baseline)
+冷氣師傅,covered,1,900,80,960,0,0.0000,0.0662,5.3,0.00415,0.0137,0.0201,徵才,0 conv. where 5.3 were expected (CVR 0.00% vs 6.62% baseline)
+薪水,covered,1,700,55,660,0,0.0000,0.0662,3.64,0.0231,0.0475,0.0138,冷氣學徒,0 conv. where 3.6 were expected (CVR 0.00% vs 6.62% baseline)
+代碼,covered,1,1700,50,500,0,0.0000,0.0662,3.31,0.0325,0.063,0.0125,遙控器,0 conv. where 3.3 were expected (CVR 0.00% vs 6.62% baseline)
