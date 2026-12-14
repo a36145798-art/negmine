@@ -60,7 +60,7 @@ Full example reports: [English](examples/output_en/summary.md) ·
   localized headers and the text; `--encoding` overrides), Google Ads API/GAQL
   exports (`metrics.cost_micros`), and localized headers in English, Chinese,
   Japanese and Korean.
-* **No dependencies.** Pure Python standard library, Python 3.9+.
+* **No dependencies.** Pure Python standard library, Python 3.10+.
 
 ## Install
 

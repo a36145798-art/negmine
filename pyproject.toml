@@ -9,7 +9,7 @@ description = "N-gram analysis and statistically grounded negative keyword minin
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "negmine contributors" }]
 keywords = [
     "google-ads", "ppc", "sem", "search-terms", "negative-keywords",
@@ -50,7 +50,7 @@ testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 100
-target-version = "py39"
+target-version = "py310"
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP"]

@@ -148,7 +148,7 @@ def find_negatives(
     q_values: Dict[str, float] = {}
     if settings.alpha is None and settings.fdr is not None and p_values:
         names = list(p_values)
-        q_values = dict(zip(names, benjamini_hochberg([p_values[n] for n in names])))
+        q_values = dict(zip(names, benjamini_hochberg([p_values[n] for n in names]), strict=True))
 
     candidates: List[Candidate] = []
     for phrase in pool:
